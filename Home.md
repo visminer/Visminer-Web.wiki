@@ -2,9 +2,9 @@ Welcome to the Visminer-Web wiki!
 
 This page is under development.
 
-We already have some videos (in Portuguese) about the visminer-web. Please, if you need anything, do not hesitate in contact us.
+We already have some videos (in Portuguese) about the visminer-web. They show how it works and how one can add a new visualization to the project. Please, if you need anything, do not hesitate in contact us.
 
-Videos
+Videos (see in this order)
 
 https://youtu.be/Zs_OB8-Mzi0
 
